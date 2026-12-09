@@ -12,13 +12,12 @@ Projects completed during the **Oasis Infobyte Student Internship Program (OIBSI
 ---
  
 ## Projects
- 
-| # | Task | Folder | Tech |
-|---|------|--------|------|------------|
-| 1 | Landing Page | [`WebDev-L1-LandingPage`](./WebDev-L1-LandingPage) | HTML5, CSS3 | 
-| 2 | Personal Portfolio | [`WebDev-L1-Portfolio`](./WebDev-L1-Portfolio) | HTML5, CSS3 |
-| 3 | Temperature Converter | [`WebDev-L1-TemperatureConverter`](./WebDev-L1-TemperatureConverter) | HTML5, CSS3, JavaScript |
 
+| # | Task | Folder | Tech |
+|---|------|--------|------|
+| 1 | Landing Page | [`WebDev-L1-LandingPage`](./WebDev-L1-LandingPage) | HTML5, CSS3 |
+| 2 | Personal Portfolio | [`WebDev-L1-Portfolio`](./WebDev-L1-Portfolio) | HTML5, CSS3, JavaScript |
+| 3 | Temperature Converter | [`WebDev-L1-TemperatureConverter`](./WebDev-L1-TemperatureConverter) | HTML5, CSS3, JavaScript |
  
 ## Task 1 — Landing Page
  
