@@ -13,15 +13,12 @@ Projects completed during the **Oasis Infobyte Student Internship Program (OIBSI
  
 ## Projects
  
-| # | Task | Folder | Tech | Demo Video |
+| # | Task | Folder | Tech ||
 |---|------|--------|------|------------|
-| 1 | Landing Page | [`WebDev-L1-LandingPage`](./WebDev-L1-LandingPage) | HTML5, CSS3 | [Watch on LinkedIn](#) |
-| 2 | Personal Portfolio | [`WebDev-L1-Portfolio`](./WebDev-L1-Portfolio) | HTML5, CSS3 | [Watch on LinkedIn](#) |
-| 3 | Temperature Converter | [`WebDev-L1-TemperatureConverter`](./WebDev-L1-TemperatureConverter) | HTML5, CSS3, JavaScript | [Watch on LinkedIn](#) |
- 
-<!-- TODO: replace each (#) with the real LinkedIn post link -->
- 
----
+| 1 | Landing Page | [`WebDev-L1-LandingPage`](./WebDev-L1-LandingPage) | HTML5, CSS3 | 
+| 2 | Personal Portfolio | [`WebDev-L1-Portfolio`](./WebDev-L1-Portfolio) | HTML5, CSS3 |
+| 3 | Temperature Converter | [`WebDev-L1-TemperatureConverter`](./WebDev-L1-TemperatureConverter) | HTML5, CSS3, JavaScript |
+
  
 ## Task 1 — Landing Page
  
