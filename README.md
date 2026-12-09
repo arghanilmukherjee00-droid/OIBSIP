@@ -13,7 +13,7 @@ Projects completed during the **Oasis Infobyte Student Internship Program (OIBSI
  
 ## Projects
  
-| # | Task | Folder | Tech ||
+| # | Task | Folder | Tech |
 |---|------|--------|------|------------|
 | 1 | Landing Page | [`WebDev-L1-LandingPage`](./WebDev-L1-LandingPage) | HTML5, CSS3 | 
 | 2 | Personal Portfolio | [`WebDev-L1-Portfolio`](./WebDev-L1-Portfolio) | HTML5, CSS3 |
