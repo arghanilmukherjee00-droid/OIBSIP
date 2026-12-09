@@ -4,9 +4,6 @@
 
 My personal portfolio website. It shows my profile, skills and projects, and how to contact me. It works on desktop and mobile and has a light/dark theme toggle.
 
-## 🔗 Live Demo
-_https://github.com/arghanilmukherjee00-droid/OIBSIP/tree/main/WebDev-L1-Portfolio_
-
 ## 🛠️ Tech Stack
 - HTML5 (semantic layout)
 - CSS3 (Flexbox, Grid, CSS variables, media queries, smooth scroll)
@@ -19,7 +16,7 @@ _https://github.com/arghanilmukherjee00-droid/OIBSIP/tree/main/WebDev-L1-Portfol
 | Profile/hero: name, role title, avatar | ✅ |
 | About Me section (2–3 sentences) | ✅ |
 | Skills section as a visual grid | ✅ 4 skill groups |
-| Projects section with 2+ cards (title, description, GitHub link) | ✅ 3 cards |
+| Projects section with 2+ cards (title, description, GitHub link) | ✅ 2 cards |
 | Contact section: name, email, LinkedIn/GitHub icons | ✅ |
 | Smooth scroll navigation | ✅ `scroll-behavior: smooth` |
 | Consistent branding (colours, fonts) | ✅ CSS variables |
